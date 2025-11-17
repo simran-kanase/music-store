@@ -37,7 +37,7 @@
         d.innerHTML = `
           <div class='cover'>${a.title.split(' ').map(s=>s[0]).slice(0,2).join('')}</div>
           <div class='title'>${a.title}</div>
-          <div class='meta'><span>${a.artist}</span><span>• ${a.genre}</span><span style='float:right'>${a.price.toFixed(2)}$</span></div>
+          <div class='meta'><span>${a.artist}</span><span>• ${a.genre}</span><span style='float:right'>${a.price.toFixed(2)}Rs</span></div>
           <div class='cta'>
             <button class='btn secondary' data-info='${a.id}'>Info</button>
             <button class='btn primary' data-buy='${a.id}'>Buy</button>
