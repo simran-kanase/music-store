@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Music Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Simple Music Store</h1>
+      <div class="controls">
+        <input id="search" placeholder="Search by title or artist" />
+        <select id="genre">
+          <option value="all">All genres</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <div id="grid" class="grid"></div>
+      <div id="no-results" class="notice" style="display:none">No albums found.</div>
+    </main>
+
+  </div>
+
+  <div id="modal" class="modal">
+    <div class="panel">
+      <h3 id="modal-title">Thanks</h3>
+      <p id="modal-body">This is a demo — no assets or real checkout.</p>
+      <div style="display:flex;justify-content:flex-end;margin-top:12px">
+        <button id="close-modal" class="btn secondary">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
